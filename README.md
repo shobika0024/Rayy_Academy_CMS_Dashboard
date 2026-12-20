@@ -4,7 +4,7 @@ A modern, user-friendly Content Management System (CMS) dashboard designed for a
 
 ## 🔗 Design & Prototype
 
- **Figma Design & Interactive Prototype:** https://www.figma.com/proto/gS3AbThaM1GLXHbfixwoSB/RAYY-ACADEMY-CMS-DASHBOARD?node-id=1008-2046&p=f&t=GEZj3cjD5Fjfvxtv-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1008%3A3022
+ **Figma Design & Interactive Prototype:** [https://www.figma.com/proto/gS3AbThaM1GLXHbfixwoSB/RAYY-ACADEMY-CMS-DASHBOARD?node-id=1008-2046&p=f&t=GEZj3cjD5Fjfvxtv-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1008%3A3022]
  **Live Preview:** http://localhost:5173/
 
 ## ✨ Key Features
