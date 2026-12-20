@@ -1,4 +1,4 @@
-# Rayy Academy — No-Code CMS Dashboard
+# Rayy Academy —  CMS Dashboard
 
 A modern, user-friendly Content Management System (CMS) dashboard designed for an IT training institute to manage **Courses, Blog Posts, Announcements, and Student Testimonials** through an intuitive admin interface.
 
