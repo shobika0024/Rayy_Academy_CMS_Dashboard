@@ -121,9 +121,14 @@ function loadEntries(): Entry[] {
 
 function loadAdminName(): string {
   try {
-    return window.localStorage.getItem(STORAGE_NAME_KEY) || 'Alex Morgan'
+    const storedName = window.localStorage.getItem(STORAGE_NAME_KEY)
+    if (!storedName || /^alex(?:\s+(morgan|shob))?$/i.test(storedName.trim())) {
+      window.localStorage.setItem(STORAGE_NAME_KEY, 'Shobika')
+      return 'Shobika'
+    }
+    return storedName
   } catch {
-    return 'Alex Morgan'
+    return 'Shobika'
   }
 }
 
